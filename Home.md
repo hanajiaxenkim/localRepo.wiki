@@ -6,5 +6,5 @@
 継続は力なり。
 
 ### done_r7.aki
-[here](with2taru(r7.aki) 
+[here](with2taru(r7.aki)) 
 
