@@ -5,6 +5,6 @@
 ### ７＋２＋１Story
 継続は力なり。
 
-### todo
+### done@r7.aki
 [here](20251011with2taru) 
 
