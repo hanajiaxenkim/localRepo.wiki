@@ -6,5 +6,5 @@
 継続は力なり。
 
 ### todo
-[here](todo) 
+[here](20251011with2taru) 
 
