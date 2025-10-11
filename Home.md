@@ -6,5 +6,5 @@
 継続は力なり。
 
 ### done@r7.aki
-[here](20251011with2taru) 
+[here](with2taru@r7.aki.1011) 
 
